@@ -1043,15 +1043,11 @@ document.addEventListener('DOMContentLoaded', () => {
       }, 250);
     };
 
-    downloadBtnTh.addEventListener('click', (e) => {
-      e.preventDefault();
+    downloadBtnTh.addEventListener('click', () => {
       if (typeof toggleDropdown === 'function') toggleDropdown(false);
-      handleDownload('th');
     });
-    downloadBtnEn.addEventListener('click', (e) => {
-      e.preventDefault();
+    downloadBtnEn.addEventListener('click', () => {
       if (typeof toggleDropdown === 'function') toggleDropdown(false);
-      handleDownload('en');
     });
   }
 
