@@ -399,6 +399,10 @@ document.addEventListener('DOMContentLoaded', () => {
             if (iconSpan) iconSpan.textContent = 'picture_as_pdf';
             if (thSpan) thSpan.textContent = 'ดู PDF ฉบับเต็ม';
             if (enSpan) enSpan.textContent = 'View Full PDF';
+          } else if (pdf.includes('line.me')) {
+            if (iconSpan) iconSpan.textContent = 'open_in_new';
+            if (thSpan) thSpan.textContent = 'เปิดดูใน LINE STORE';
+            if (enSpan) enSpan.textContent = 'View on LINE STORE';
           } else {
             if (iconSpan) iconSpan.textContent = 'open_in_new';
             if (thSpan) thSpan.textContent = 'ไปยังหน้าเว็บแอป';
